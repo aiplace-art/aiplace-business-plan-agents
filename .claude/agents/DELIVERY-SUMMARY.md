@@ -95,7 +95,7 @@
 
 ## Agent System Overview
 
-### 14 Specialized Agents
+### 16 Specialized Agents (Updated v2.0.0)
 
 #### 🎯 Core Agents (9)
 1. **Market Researcher** - Анализ рынка, TAM/SAM/SOM, конкуренты
@@ -108,12 +108,14 @@
 8. **Operations Designer** - Операционный план, процессы
 9. **Compliance Specialist** - Töötukassa требования, регуляции
 
-#### 🛠️ Support Agents (5)
+#### 🛠️ Support Agents (7)
 10. **QA Reviewer** - Контроль качества, проверка на ошибки
-11. **Data Validator** - Валидация финансовых расчетов
-12. **Translation Coordinator** - Перевод эстонский/английский
+11. **Consistency Checker** - Проверка согласованности данных
+12. **Cross-Reference Linker** - Кросс-ссылки между разделами
 13. **Document Formatter** - PDF форматирование
-14. **Integration Manager** - Координация и финальная сборка
+14. **Glossary Manager** - Управление терминологией
+15. **Russian Translator** - ✨ Перевод на русский язык, бизнес-терминология
+16. **Estonian Translator** - ✨ Перевод на эстонский, Töötukassa compliance
 
 ---
 
